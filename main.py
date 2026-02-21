@@ -27,6 +27,11 @@ def root():
 
 
 @app.get('/countries')
+
+@app.get('/countries/{country}')
+def cities(country: str):
+    return list(data[country].keys())
+
 def countries():
     return list(data.keys())
 
